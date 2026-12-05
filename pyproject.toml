@@ -12,3 +12,14 @@ dependencies = [
     "graphviz (>=0.21,<0.22.0)",
     "dask-kubernetes[helm] (>=2026.3.0,<2026.4.0)"
 ]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17",
+]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
